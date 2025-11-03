@@ -1,0 +1,23 @@
+# Зависимости
+node_modules/
+/dist/
+/build/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Переменные окружения
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE и OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
